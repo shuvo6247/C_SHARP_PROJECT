@@ -1,0 +1,7 @@
+SELECT TOP (1000) [Id]
+      ,[Name]
+      ,[FramName]
+      ,[Phone]
+      ,[Email]
+      ,[Password]
+  FROM [POULTRY].[dbo].[Signup]

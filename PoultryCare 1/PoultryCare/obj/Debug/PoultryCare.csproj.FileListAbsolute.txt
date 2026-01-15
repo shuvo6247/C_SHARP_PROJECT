@@ -1,0 +1,38 @@
+D:\PoultryCare\bin\Debug\PoultryCare.exe.config
+D:\PoultryCare\bin\Debug\PoultryCare.exe
+D:\PoultryCare\bin\Debug\PoultryCare.pdb
+D:\PoultryCare\bin\Debug\Guna.UI2.dll
+D:\PoultryCare\obj\Debug\PoultryCare.csproj.AssemblyReference.cache
+D:\PoultryCare\obj\Debug\PoultryCare.Form1.resources
+D:\PoultryCare\obj\Debug\PoultryCare.Properties.Resources.resources
+D:\PoultryCare\obj\Debug\PoultryCare.csproj.GenerateResource.cache
+D:\PoultryCare\obj\Debug\PoultryCare.csproj.CoreCompileInputs.cache
+D:\PoultryCare\obj\Debug\PoultryC.D1CAF7CE.Up2Date
+D:\PoultryCare\obj\Debug\PoultryCare.exe
+D:\PoultryCare\obj\Debug\PoultryCare.pdb
+D:\PoultryCare\obj\Debug\PoultryCare.Form2.resources
+D:\PoultryCare\obj\Debug\PoultryCare.Form3.resources
+D:\PoultryCare\obj\Debug\PoultryCare.Form4.resources
+D:\PoultryCare\obj\Debug\PoultryCare.UserControl1.resources
+D:\PoultryCare\obj\Debug\PoultryCare.UserControl2.resources
+D:\PoultryCare\obj\Debug\PoultryCare.FrmAddFlock.resources
+D:\PoultryCare\obj\Debug\PoultryCare.exe.config
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.exe.config
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.exe
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.pdb
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\bin\Debug\PoultryCare.exe.config
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\bin\Debug\PoultryCare.exe
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\bin\Debug\PoultryCare.pdb
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\bin\Debug\Guna.UI2.dll
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.Form1.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.Form2.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.Form3.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.Form4.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.FrmAddFlock.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.Properties.Resources.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.UserControl1.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.UserControl2.resources
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.csproj.GenerateResource.cache
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryCare.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\PoultryCare 1\PoultryCare\obj\Debug\PoultryC.D1CAF7CE.Up2Date

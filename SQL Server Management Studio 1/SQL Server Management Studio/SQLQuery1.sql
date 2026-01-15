@@ -1,0 +1,10 @@
+SELECT TOP (1000) [Id]
+      ,[FlockName]
+      ,[BreedName]
+      ,[StartDate]
+      ,[StartAge]
+      ,[OpeningBirds]
+      ,[ShedNumber]
+      ,[Status]
+
+  FROM [POULTRY].[dbo].[PoultryFlocks]
